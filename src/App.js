@@ -97,7 +97,7 @@ export default function HealFibreWebsite() {
               <div className="text-xl">Sustainable Materials</div>
             </div>
             <div>
-              <div className="text-5xl font-bold mb-2">500+</div>
+              <div className="text-5xl font-bold mb-2">15+</div>
               <div className="text-xl">Women Supported</div>
             </div>
             <div>
