@@ -306,7 +306,7 @@ export default function HealFibreWebsite() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold text-gray-800 mb-2">Our Location</h3>
-                    <p className="text-gray-600">Kumasi, Ashanti Region<br />Ghana, West Africa</p>
+                    <p className="text-gray-600">Tamale, Northern Region<br />Ghana, West Africa</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -324,7 +324,7 @@ export default function HealFibreWebsite() {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold text-gray-800 mb-2">Call Us</h3>
-                    <p className="text-gray-600">+233 XX XXX XXXX<br />Mon-Fri, 8am-5pm GMT</p>
+                    <p className="text-gray-600">+233 594438287<br />Mon-Fri, 8am-5pm GMT</p>
                   </div>
                 </div>
               </div>
@@ -374,7 +374,7 @@ export default function HealFibreWebsite() {
             <div>
               <h3 className="text-lg font-semibold mb-4">Connect With Us</h3>
               <p className="text-gray-400 mb-2">info@healfibre.com</p>
-              <p className="text-gray-400">Kumasi, Ghana</p>
+              <p className="text-gray-400">Tamale, Ghana</p>
             </div>
           </div>
           <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
